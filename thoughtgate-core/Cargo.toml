@@ -39,7 +39,7 @@ arc-swap.workspace = true
 http = "1"
 
 # Policy engine (REQ-POL-001)
-cedar-policy = "4.8.0"
+cedar-policy = "4.9.0"
 base64 = "0.22"
 
 # Task lifecycle (REQ-GOV-001)
@@ -82,7 +82,7 @@ smallvec = "1"
 rand = "0.9"
 
 [dev-dependencies]
-proptest = "1.0"
+proptest = "1.10"
 insta = { version = "1.46.1", features = ["json"] }
 criterion = { version = "0.8", features = ["async_tokio"] }
 wiremock = "0.6"
