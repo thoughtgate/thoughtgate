@@ -6,7 +6,7 @@
 # Production deployments should use the main Dockerfile instead.
 
 # Build stage
-FROM rust:1.93 AS builder
+FROM rust:1.94 AS builder
 WORKDIR /app
 
 # Copy only dependency manifests first (for caching)
