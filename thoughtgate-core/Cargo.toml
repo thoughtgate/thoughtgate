@@ -39,7 +39,7 @@ arc-swap.workspace = true
 http = "1"
 
 # Policy engine (REQ-POL-001)
-cedar-policy = "4.8.0"
+cedar-policy = "4.9.1"
 base64 = "0.22"
 
 # Task lifecycle (REQ-GOV-001)
@@ -67,7 +67,7 @@ axum.workspace = true
 # Note: Metrics use prometheus-client below, not OTel metrics
 opentelemetry.workspace = true
 opentelemetry_sdk.workspace = true
-opentelemetry-otlp = { version = "=0.31.0", default-features = false, features = ["http-proto", "reqwest-client", "trace"] }
+opentelemetry-otlp = { version = "=0.31.1", default-features = false, features = ["http-proto", "reqwest-client", "trace"] }
 
 # Prometheus metrics (REQ-OBS-002 §6)
 prometheus-client.workspace = true
@@ -82,8 +82,8 @@ smallvec = "1"
 rand = "0.9"
 
 [dev-dependencies]
-proptest = "1.0"
-insta = { version = "1.46.1", features = ["json"] }
+proptest = "1.11"
+insta = { version = "1.47.2", features = ["json"] }
 criterion = { version = "0.8", features = ["async_tokio"] }
 wiremock = "0.6"
 serial_test.workspace = true
