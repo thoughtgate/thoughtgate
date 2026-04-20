@@ -1,5 +1,5 @@
 # Build stage - Alpine for musl static linking
-FROM rust:1.93-alpine AS builder
+FROM rust:1.95-alpine AS builder
 
 # Install musl-dev for static linking
 RUN apk add --no-cache musl-dev
